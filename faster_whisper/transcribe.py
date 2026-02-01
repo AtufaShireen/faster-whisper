@@ -1399,6 +1399,7 @@ class WhisperModel:
 
         return self.model.encode(features, to_cpu=to_cpu)
 
+
     def generate_with_fallback(
         self,
         encoder_output: ctranslate2.StorageView,
